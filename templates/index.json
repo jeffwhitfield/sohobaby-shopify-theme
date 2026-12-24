@@ -17,8 +17,8 @@
       ],
       "name": "Video hero",
       "settings": {
-        "fallback_image": "shopify://shop_images/13113320_RS_e123bb64-79a0-4dc7-855f-2d17cc54e36a.jpg",
-        "section_height": "vh_50",
+        "fallback_image": "shopify://shop_images/13113320_RS_101eba9d-c2e0-4d05-a667-dcd78adf1ed5.jpg",
+        "section_height": "vh_95",
         "overlay_color": "#000000",
         "overlay_opacity": 0,
         "title": "",
